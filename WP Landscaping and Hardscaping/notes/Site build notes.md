@@ -10,9 +10,9 @@ tags: [wp-landscaping, website]
 
 `site/` is a plain static site: HTML, CSS and JavaScript, no framework, no build step needed to host it.
 
-- `index.html`: home. Section-cut hero, landscaping and hardscaping split, process, before/after, yard calendar, areas, reviews, FAQ.
+- `index.html`: home. Full-photo hero with call buttons and a trust row, 8 service photo cards, about split, stats band, 3-step process, project photo grid, cost planner promo, Google review cards, yard calendar, service areas with map, FAQ, photo call-to-action, dark footer, and a fixed Call / Estimate bar on phones.
 - `services.html`: 18 services in four groups, each with a "Get a quote" link that pre-ticks it on the form.
-- `work.html`: filterable gallery (photo slots) and before/after.
+- `work.html`: filterable photo gallery and a before/after photo pair.
 - `areas.html`: a section per town.
 - `about.html`: owner and promises.
 - `quote.html`: cost planner and three-step quote form.
@@ -20,9 +20,10 @@ tags: [wp-landscaping, website]
 
 ## Design
 
-- Colours from the job site: loblolly pine green `#173a2f`, Bermuda sod `#6fa640`, pine straw gold `#d4a23a`, chert `#f2f3ee`, and Alabama red clay `#a8432b` used only in the illustrations.
-- Type: Archivo, with its wide width for headlines.
-- The one bold element is the hero: a cut through a yard showing sod, topsoil, pine straw, a French drain, pavers, bedding sand, compacted base and red clay, each labelled. The layers settle in from the clay up when the page loads; the animation is off for people who turn off motion.
+- Redesigned on 4 December 2026 to match the look and layout of rivalslandscaping.com and ulchmulch.com: photo-led, white header with a gold estimate button, green and gold palette, rounded photo cards.
+- Colours: green `#1f4d2e`, dark green `#143521`, gold `#c9a24a`, soft background `#f4f6f1`.
+- Type: Montserrat for headings, Inter for body text.
+- Photos in `site/img/` are free Unsplash stock photos used as stand-ins. Every gallery has an "Example photos" note. Replace them with real WP job photos before launch, keeping the same file names.
 
 ## Editing
 
@@ -48,6 +49,8 @@ Headless Chromium, desktop 1366 px and phone 390 px, all passed:
 - Service deep links pre-tick the right box
 - Validation: no service picked, missing address, bad ZIP, bad email
 - Email fallback, form-service success, and form-service failure paths
-- Gallery filter, keyboard control of the before/after slider, current-season highlight
+- Gallery filter, before/after photos load, current-season highlight
+- Every image on every page loads (no broken photos)
+- Quote form shows only the right buttons on each step
 
 Related: [Competitor comparison](Competitor%20comparison.md), [Launch checklist](Launch%20checklist.md)

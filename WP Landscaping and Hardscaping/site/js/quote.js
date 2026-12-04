@@ -175,7 +175,7 @@
         ? "<p>Your email app should have opened with your request filled in. Press send there and we'll call you back within one business day. If nothing opened, call us or email <a href=\"mailto:" + cfg.email + "\">" + cfg.email + "</a> and paste the summary below.</p>"
         : "<p>Thanks. We have your request and will call you within one business day to set up a site walk.</p>") +
       '<p><strong>What you sent</strong></p><div class="summary-box"></div>' +
-      '<p style="margin-top:1.25rem"><a class="btn btn--pine" href="index.html">Back to home</a></p></div>';
+      '<p style="margin-top:1.25rem"><a class="btn btn--green" href="index.html">Back to home</a></p></div>';
     wrap.querySelector(".summary-box").textContent = text;
     document.getElementById("q-done").focus();
   }

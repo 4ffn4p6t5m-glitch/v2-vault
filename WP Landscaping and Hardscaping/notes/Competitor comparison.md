@@ -46,9 +46,8 @@ Landscape installation, sod, retaining walls, irrigation, lighting, maintenance,
 
 - Cost planner with planning ranges per service (prices are placeholders, see [Launch checklist](Launch%20checklist.md))
 - Three-step quote form: services, property, timeline, budget, contact, photos; can be pre-filled from the planner or a service link
-- Before/after drag slider
+- Before/after photo pair
 - East Alabama yard calendar that highlights the current season
-- Section-cut hero illustration showing the layers under a yard
 - "Game-day ready" cleanups for Auburn home football weekends
 - FAQ and local business structured data for Google rich results
 - Auburn, Opelika and Lake Martin as the home market, with a section per town

@@ -26,7 +26,7 @@ The site makes no licensing or insurance claims yet. Check what he holds before 
 
 ## Content
 
-- [ ] Real project photos for the gallery, About page and the before/after slider
+- [ ] Replace the Unsplash stand-in photos in `site/img/` with real WP job photos (same file names), including a real before/after pair, then remove the "Example photos" notes
 - [ ] Logo: the site uses a placeholder "WP" mark
 - [ ] Google Business Profile, then put the review widget in the "What neighbors say" section
 
