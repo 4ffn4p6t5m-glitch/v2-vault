@@ -1,0 +1,107 @@
+{
+  "_note": "Business facts. Anything marked PLACEHOLDER must be confirmed with the owner before launch. Keep phone/email in step with site/js/config.js.",
+  "business": {
+    "name": "WP Landscaping & Hardscaping",
+    "owner": "William Johnson",
+    "phoneDisplay": "(334) 555-0142",
+    "phoneHref": "+13345550142",
+    "email": "hello@wplandscapingal.com",
+    "domain": "https://www.wplandscapingal.com",
+    "hours": "Mon to Fri 7am to 5pm, Sat by appointment",
+    "hoursSchema": "Mo-Fr 07:00-17:00",
+    "facebook": "https://www.facebook.com/",
+    "instagram": "https://www.instagram.com/",
+    "reviewUrl": "https://www.google.com/maps"
+  },
+  "serviceGroups": [
+    {
+      "id": "landscaping",
+      "name": "Landscaping",
+      "intro": "Lawns, beds, trees and the soil under them.",
+      "services": [
+        {"id": "landscape-design", "name": "Landscape design", "quote": "Landscape design", "desc": "We'll draw the plan for you: layout, plant list and materials, sized to your budget. Already have a plan from a designer or architect? We build to it exactly, no redesign."},
+        {"id": "landscape-installation", "name": "Landscape installation", "quote": "Landscape installation", "desc": "New beds, shrubs, trees and perennials planted in amended soil, edged and finished with straw or mulch. Red clay gets broken up and fed before anything goes in the ground."},
+        {"id": "sod", "name": "Sod installation", "quote": "Sod installation", "desc": "Bermuda, Zoysia, Centipede or St. Augustine, matched to your sun and use. We grade, prep and roll it, and tell you exactly how to water it the first three weeks."},
+        {"id": "planting-trimming", "name": "Planting and trimming", "quote": "Planting and trimming", "desc": "Seasonal color, shrub shaping and hedge trimming done at the right time of year so plants flower instead of getting cut back."},
+        {"id": "pine-straw", "name": "Pine straw, mulch and rock", "quote": "Pine straw, mulch and rock", "desc": "Long-leaf pine straw, hardwood mulch or river rock, laid thick and tucked at the edges. Ask about a twice-a-year refresh."},
+        {"id": "tree-removal", "name": "Tree removal and trimming", "quote": "Tree removal and trimming", "desc": "Removal of dead, leaning or unwanted trees, limb-ups and storm cleanup, with stump grinding so the spot can be replanted or sodded."},
+        {"id": "cleanup", "name": "Yard cleanups", "quote": "Yard cleanup", "desc": "One-time overhauls for an overgrown yard, a house going on the market or a new move-in: cut back, weed, edge, haul off and re-straw."}
+      ]
+    },
+    {
+      "id": "hardscaping",
+      "name": "Hardscaping",
+      "intro": "Patios, walls and everything built from stone, brick and block.",
+      "services": [
+        {"id": "pavers-patios", "name": "Pavers and patios", "quote": "Pavers and patios", "desc": "Concrete pavers, bluestone, flagstone or brick on a compacted stone base, so it doesn't sink or shift. Built with a slight slope away from the house."},
+        {"id": "retaining-walls", "name": "Retaining walls", "quote": "Retaining walls", "desc": "Block and natural stone walls with drain stone and pipe behind them, for sloped lots, lake lots and terraced beds."},
+        {"id": "masonry", "name": "Brick and stone masonry", "quote": "Brick and stone masonry", "desc": "Mortared seat walls, columns, steps, mailboxes and veneers, laid by our own crew instead of a subcontractor."},
+        {"id": "outdoor-kitchens", "name": "Outdoor kitchens and fire pits", "quote": "Outdoor kitchens and fire pits", "desc": "Built-in grills, counters, fire pits and fireplaces that tie into the patio around them. Ready for game-day crowds."},
+        {"id": "walkways", "name": "Walkways, steps and driveways", "quote": "Walkways, steps and driveways", "desc": "Stepping-stone paths, stone steps, cobblestone aprons and pea gravel drives that drain instead of washing out."}
+      ]
+    },
+    {
+      "id": "systems",
+      "name": "Water and light",
+      "intro": "The systems that keep a yard dry where it should be dry, green where it should be green, and lit at night.",
+      "services": [
+        {"id": "drainage", "name": "Grading and drainage", "quote": "Grading and drainage", "desc": "Red clay doesn't drain. We fix standing water and wet crawlspaces with regrading, French drains, dry creek beds and downspout lines."},
+        {"id": "irrigation", "name": "Irrigation", "quote": "Irrigation", "desc": "New sprinkler and drip systems zoned by sun and plant type, with a smart controller. Repairs and spring start-ups on existing systems too."},
+        {"id": "lighting", "name": "Landscape lighting", "quote": "Landscape lighting", "desc": "Low-voltage LED path, up and wall lights on a timer, placed so the house and trees look good at night and the steps are safe."}
+      ]
+    },
+    {
+      "id": "care",
+      "name": "Ongoing care",
+      "intro": "Keep it looking the way it did the day we finished.",
+      "services": [
+        {"id": "maintenance", "name": "Residential maintenance plans", "quote": "Maintenance plan", "desc": "Mowing, edging, blowing, bed weeding and seasonal straw on a set schedule, weekly or every other week, with the same crew each visit."},
+        {"id": "commercial", "name": "Commercial and HOA grounds", "quote": "Commercial or HOA grounds", "desc": "Grounds care for offices, storefronts, rentals and neighborhood entrances, with one point of contact and a set monthly price."},
+        {"id": "game-day", "name": "Game-day ready cleanups", "quote": "Game-day cleanup", "desc": "A tidy-up before a home football weekend or a family visit: mow, edge, trim, fresh straw and a blown-off patio, booked around the game schedule."}
+      ]
+    }
+  ],
+  "footerServices": [
+    {"id": "pavers-patios", "name": "Pavers and patios"},
+    {"id": "retaining-walls", "name": "Retaining walls"},
+    {"id": "landscape-installation", "name": "Landscape installation"},
+    {"id": "drainage", "name": "Grading and drainage"},
+    {"id": "maintenance", "name": "Maintenance plans"}
+  ],
+  "areas": [
+    {"id": "auburn", "name": "Auburn", "short": "Home base", "body": "Our home base. From older lots near downtown and campus to new builds on the edge of town, we work all over Auburn.", "points": ["Full landscape and hardscape builds", "Maintenance plans with a set crew", "Game-day cleanups in football season"]},
+    {"id": "opelika", "name": "Opelika", "short": "Next door, same crew", "body": "Same crew and same scheduling as Auburn. Historic homes, newer subdivisions and Opelika businesses.", "points": ["Patios, walkways and masonry", "Commercial and storefront grounds", "Sod and irrigation"]},
+    {"id": "lake-martin", "name": "Lake Martin", "short": "Dadeville, Alex City, Eclectic", "body": "Lake lots are steep and wet. Walls, steps and drainage that hold up to the slope, plus plantings that handle lake-house weekends.", "points": ["Retaining walls and stone steps", "Drainage on sloped lots", "Lighting for paths, steps and patios"]},
+    {"id": "smiths-station", "name": "Smiths Station", "short": "South Lee County", "body": "Lawns, beds and patios across Smiths Station and the south end of Lee County.", "points": ["Sod and lawn renovation", "Pavers and fire pits", "Maintenance plans"]},
+    {"id": "loachapoka", "name": "Loachapoka and Waverly", "short": "West and north of Auburn", "body": "Bigger country lots that need grading, drainage and long runs of irrigation or lighting.", "points": ["Grading and drainage", "Tree removal", "Large-lot sod"]},
+    {"id": "notasulga", "name": "Notasulga", "short": "North-west of Auburn", "body": "Landscaping, cleanups and hardscape projects in Notasulga and the surrounding area.", "points": ["Yard cleanups", "Planting beds", "Walkways and patios"]},
+    {"id": "tuskegee", "name": "Tuskegee", "short": "Macon County", "body": "Residential and commercial work in Tuskegee and across Macon County.", "points": ["Commercial grounds", "Landscape installation", "Drainage fixes"]},
+    {"id": "valley", "name": "Valley and Lanett", "short": "Chambers County", "body": "Patios, walls and landscape installs in Valley, Lanett and the river towns.", "points": ["Retaining walls", "Landscape lighting", "Irrigation"]}
+  ],
+  "seasons": [
+    {"id": "winter", "name": "Winter", "months": "December to February", "items": ["Patios, walls and drainage builds while the yard is dormant", "Plant trees and shrubs", "Dormant pruning", "Book spring work early"]},
+    {"id": "spring", "name": "Spring", "months": "March to May", "items": ["Pre-emergent weed control", "Irrigation start-up and repairs", "Fresh pine straw", "Warm-season sod once the soil warms"]},
+    {"id": "summer", "name": "Summer", "months": "June to August", "items": ["Weekly mowing", "Sod installs while the grass is growing fast", "Irrigation checks in the heat", "Lighting installs for long evenings"]},
+    {"id": "fall", "name": "Fall", "months": "September to November", "items": ["Game-day cleanups", "Best season to plant trees and shrubs", "Leaf cleanup and fall straw", "Plan winter hardscape projects"]}
+  ],
+  "faq": [
+    {"q": "Do you design, or do I need my own designer?", "a": "Either works. We can draw the plan for you, or build exactly from a plan your landscape architect or designer already made."},
+    {"q": "What areas do you serve?", "a": "Auburn, Opelika, Lake Martin, Smiths Station, Loachapoka, Waverly, Notasulga, Tuskegee, Valley and Lanett. Outside that? <a href=\"quote.html\">Send your address</a> and we'll tell you."},
+    {"q": "How much will my project cost?", "a": "Use the <a href=\"quote.html\">cost planner</a> for a planning range, then we'll give you a written, line-by-line quote after a free site walk."},
+    {"q": "My yard holds water. Can you fix that?", "a": "Yes. East Alabama red clay drains slowly, so we look at grade first, then add French drains, dry creek beds or downspout lines where they're needed. If we're building a patio, the drainage is planned into it."},
+    {"q": "When is the best time to put down sod?", "a": "Warm-season grasses like Bermuda and Zoysia root fastest from late spring through summer, when they're actively growing. We can lay sod other times of year, but it needs more care to take."},
+    {"q": "Will you maintain it after it's installed?", "a": "Yes. Most install customers add a maintenance plan, so the crew that built it keeps it mowed, trimmed and re-strawed."},
+    {"q": "Do you work on businesses and HOAs?", "a": "Yes. We maintain commercial properties, rentals and neighborhood common areas, and install landscapes for new construction."}
+  ],
+  "work": [
+    {"cat": "hardscape", "title": "Bluestone patio and seat wall", "note": "Photo slot"},
+    {"cat": "landscape", "title": "Front bed renovation", "note": "Photo slot"},
+    {"cat": "hardscape", "title": "Block retaining wall, lake lot", "note": "Photo slot"},
+    {"cat": "lighting", "title": "Path and up-lighting", "note": "Photo slot"},
+    {"cat": "landscape", "title": "Bermuda sod install", "note": "Photo slot"},
+    {"cat": "hardscape", "title": "Outdoor kitchen and fire pit", "note": "Photo slot"},
+    {"cat": "maintenance", "title": "Biweekly maintenance plan", "note": "Photo slot"},
+    {"cat": "landscape", "title": "Dry creek bed drainage fix", "note": "Photo slot"},
+    {"cat": "hardscape", "title": "Pea gravel drive with cobble apron", "note": "Photo slot"}
+  ]
+}
